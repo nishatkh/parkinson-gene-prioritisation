@@ -1,0 +1,6 @@
+Seed,AUPRC,AUROC,CV AUPRC,Best parameters
+0,0.2559,0.6128,0.2288,"{'max_depth': 5, 'min_samples_leaf': 5, 'n_estimators': 200}"
+1,0.4152,0.7065,0.2847,"{'max_depth': 5, 'min_samples_leaf': 5, 'n_estimators': 400}"
+2,0.2648,0.6544,0.2393,"{'max_depth': 5, 'min_samples_leaf': 5, 'n_estimators': 400}"
+3,0.1502,0.4824,0.322,"{'max_depth': 5, 'min_samples_leaf': 5, 'n_estimators': 200}"
+4,0.2386,0.6553,0.2583,"{'max_depth': 3, 'min_samples_leaf': 5, 'n_estimators': 400}"

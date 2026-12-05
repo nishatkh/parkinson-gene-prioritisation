@@ -1,0 +1,4 @@
+Model,TN,FP,FN,TP
+Degree only,65,68,15,11
+Logistic Regression,68,65,11,15
+Random Forest,104,29,14,12

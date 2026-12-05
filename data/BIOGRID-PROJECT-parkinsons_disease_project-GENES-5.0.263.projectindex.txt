@@ -1,0 +1,149 @@
+#BIOGRID ID	ENTREZ GENE ID	SYSTEMATIC NAME	OFFICIAL SYMBOL	SYNONYMS	ORGANISM ID	ORGANISM NAME	INTERACTION COUNT	PTM COUNT	CHEMICAL INTERACTION COUNT	SOURCE	CATEGORY VALUES	CATEGORY IDS	CATEGORY TAGS	CATEGORY EVIDENCE VALUES	CATEGORY EVIDENCE IDS	CATEGORY EVIDENCE CLASSES	CATEGORY EVIDENCE METHODS
+111639	5660	-	PSAP	GLBA|SAP1	9606	Homo sapiens	154	31	2	BIOGRID	Lipid metabolism|Sphingolipid metabolism	-	-	-	-	-	-
+107562	1140	-	CHRNB1	ACHRB|CHRNB|CMS1D|CMS2A|SCCMS	9606	Homo sapiens	49	2	6	BIOGRID	Ion transport|Transport	-	-	-	-	-	-
+111308	5290	-	PIK3CA	CLOVE|CWS5|MCAP|MCM|MCMTC|PI3K|p110-alpha	9606	Homo sapiens	312	10	3	BIOGRID	Angiogenesis|Lipid metabolism|Phagocytosis	-	-	-	-	-	-
+123728	83694	-	RPS6KL1	RSKL2	9606	Homo sapiens	54	0	0	BIOGRID	N/A	-	-	-	-	-	-
+113986	8398	CTA-228A9.2	PLA2G6	CaI-PLA2|GVI|INAD1|IPLA2-VIA|NBIA2|NBIA2A|NBIA2B|PARK14|PLA2|PNPLA9|iPLA2|iPLA2beta	9606	Homo sapiens	35	15	5	BIOGRID	Chemotaxis|Lipid metabolism|Phospholipid metabolism	-	-	-	-	-	-
+113190	7343	-	UBTF	NOR-90|UBF|UBF-1|UBF1|UBF2	9606	Homo sapiens	363	340	0	BIOGRID	Transcription|Transcription regulation	-	-	-	-	-	-
+114268	8729	-	GBF1	ARF1GEF	9606	Homo sapiens	584	272	0	BIOGRID	Host-virus interaction|Protein transport|Transport	-	-	-	-	-	-
+119471	51320	BM-013	MEX3C	MEX-3C|RKHD2|RNF194	9606	Homo sapiens	117	8	0	BIOGRID	Ubl conjugation pathway	-	-	-	-	-	-
+121699	57666	-	FBRSL1	-	9606	Homo sapiens	91	28	0	BIOGRID	N/A	-	-	-	-	-	-
+115088	9739	-	SETD1A	KMT2F|Set1|Set1A	9606	Homo sapiens	354	9	0	BIOGRID	DNA damage|Transcription|Transcription regulation	-	-	-	-	-	-
+114388	8867	-	SYNJ1	INPP5G|PARK20	9606	Homo sapiens	112	48	0	BIOGRID	Endocytosis|Lipid metabolism	-	-	-	-	-	-
+107888	1508	-	CTSB	APPS|CPSB	9606	Homo sapiens	325	83	22	BIOGRID	N/A	-	-	-	-	-	-
+107889	1509	-	CTSD	CLN10|CPSD|HEL-S-130P	9606	Homo sapiens	206	14	18	BIOGRID	N/A	-	-	-	-	-	-
+109119	2861	-	GPR37	EDNRBL|PAELR|hET(B)R-LP	9606	Homo sapiens	132	1	0	BIOGRID	N/A	-	-	-	-	-	-
+119042	30818	-	KCNIP3	CSEN|DREAM|KCHIP3	9606	Homo sapiens	56	2	0	BIOGRID	Apoptosis|Ion transport|Potassium transport|Transcription|Transcription regulation|Transport	-	-	-	-	-	-
+123552	81617	RP11-103J18.3	CAB39L	MO25-BETA|MO2L|bA103J18.3	9606	Homo sapiens	47	0	0	BIOGRID	N/A	-	-	-	-	-	-
+112218	6311	-	ATXN2	ASL13|ATX2|SCA2|TNRC13	9606	Homo sapiens	453	57	0	BIOGRID	N/A	-	-	-	-	-	-
+111946	6014	-	RIT2	RIBA|RIN|ROC2	9606	Homo sapiens	28	0	0	BIOGRID	N/A	-	-	-	-	-	-
+116815	23208	-	SYT11	SYT12|sytXI	9606	Homo sapiens	51	13	0	BIOGRID	N/A	-	-	-	-	-	-
+125700	120892	-	LRRK2	AURA17|DARDARIN|PARK8|RIPK7|ROCO2	9606	Homo sapiens	724	3	3	BIOGRID	Autophagy|Differentiation	-	-	-	-	-	-
+112353	6456	-	SH3GL2	CNSA2|EEN-B1|SH3D2A|SH3P4	9606	Homo sapiens	147	5	0	BIOGRID	Endocytosis	-	-	-	-	-	-
+124013	84286	-	TMEM175	-	9606	Homo sapiens	12	0	0	BIOGRID	Hydrogen ion transport|Ion transport|Potassium transport|Transport	-	-	-	-	-	-
+125286	114134	-	SLC2A13	HMIT	9606	Homo sapiens	30	4	0	BIOGRID	Transport	-	-	-	-	-	-
+108192	1859	-	DYRK1A	DYRK|DYRK1|HP86|MNB|MNBH|MRD7	9606	Homo sapiens	1595	58	1	BIOGRID	Host-virus interaction|Transcription|Transcription regulation	-	-	-	-	-	-
+115370	10059	-	DNM1L	DLP1|DRP1|DVLP|DYMPLE|EMPF|HDYNIV	9606	Homo sapiens	457	174	0	BIOGRID	Biological rhythms|Endocytosis|Necrosis	-	-	-	-	-	-
+111424	5428	-	POLG	MDP1|MIRAS|MTDPS4A|MTDPS4B|PEO|POLG1|POLGA|SANDO|SCAE	9606	Homo sapiens	148	39	0	BIOGRID	DNA replication	-	-	-	-	-	-
+125203	112755	-	STX1B	STX1B1|STX1B2	9606	Homo sapiens	59	10	0	BIOGRID	Neurotransmitter transport|Transport	-	-	-	-	-	-
+120995	55909	-	BIN3	-	9606	Homo sapiens	66	11	0	BIOGRID	Cell cycle|Cell division|Septation	-	-	-	-	-	-
+107267	817	-	CAMK2D	CAMKD	9606	Homo sapiens	307	478	2	BIOGRID	N/A	-	-	-	-	-	-
+121621	57568	-	SIPA1L2	SPAL2	9606	Homo sapiens	182	41	0	BIOGRID	N/A	-	-	-	-	-	-
+118126	27303	-	RBMS3	-	9606	Homo sapiens	62	17	0	BIOGRID	N/A	-	-	-	-	-	-
+107596	1182	-	CLCN3	CLC3|ClC-3	9606	Homo sapiens	117	30	0	BIOGRID	Antiport|Ion transport|Transport	-	-	-	-	-	-
+122238	64710	JC7	NUCKS1	NUCKS	9606	Homo sapiens	258	26	0	BIOGRID	DNA damage|DNA repair	-	-	-	-	-	-
+123841	83990	-	BRIP1	BACH1|FANCJ|OF	9606	Homo sapiens	257	156	0	BIOGRID	DNA damage|DNA repair	-	-	-	-	-	-
+107388	950	-	SCARB2	AMRF|CD36L2|EPM4|HLGP85|LGP85|LIMP-2|LIMPII|SR-BII	9606	Homo sapiens	235	2	0	BIOGRID	Host-virus interaction	-	-	-	-	-	-
+108913	2643	-	GCH1	DYT14|DYT5|DYT5a|GCH|GTP-CH-1|GTPCH1|HPABH4B	9606	Homo sapiens	92	17	3	BIOGRID	Tetrahydrobiopterin biosynthesis	-	-	-	-	-	-
+107819	1432	RP1-179N16.5	MAPK14	CSBP|CSBP1|CSBP2|CSPB1|EXIP|Mxi2|PRKM14|PRKM15|RK|SAPK2A|p38|p38ALPHA	9606	Homo sapiens	692	98	89	BIOGRID	Apoptosis|Stress response|Transcription|Transcription regulation	-	-	-	-	-	-
+115167	9829	-	DNAJC6	DJC6|PARK19	9606	Homo sapiens	82	21	0	BIOGRID	N/A	-	-	-	-	-	-
+114052	8477	-	GPR65	TDAG8|hTDAG8	9606	Homo sapiens	2	1	0	BIOGRID	Apoptosis	-	-	-	-	-	-
+115452	10150	RP11-128N14.1	MBNL2	MBLL|MBLL39|PRO2032	9606	Homo sapiens	47	17	0	BIOGRID	Mrna processing|Mrna splicing	-	-	-	-	-	-
+116543	22876	MSTP007	INPP5F	MSTPO47|SAC2|hSAC2	9606	Homo sapiens	67	21	0	BIOGRID	N/A	-	-	-	-	-	-
+120096	54675	-	CRLS1	C20orf155|CLS|CLS1|GCD10|dJ967N21.6	9606	Homo sapiens	9	8	0	BIOGRID	Lipid biosynthesis|Lipid metabolism|Phospholipid biosynthesis|Phospholipid metabolism	-	-	-	-	-	-
+126409	134553	-	C5orf24	-	9606	Homo sapiens	67	36	0	BIOGRID	N/A	-	-	-	-	-	-
+109372	3127	hCG_1998957	HLA-DRB5	HLA-DRB	9606	Homo sapiens	51	1	0	BIOGRID	Adaptive immunity|Immunity	-	-	-	-	-	-
+114986	9627	-	SNCAIP	SYPH1|Sph1	9606	Homo sapiens	91	39	0	BIOGRID	N/A	-	-	-	-	-	-
+121255	56928	-	SPPL2B	IMP-4|IMP4|PSH4|PSL1	9606	Homo sapiens	347	0	0	BIOGRID	N/A	-	-	-	-	-	-
+116636	22987	-	SV2C	-	9606	Homo sapiens	44	27	0	BIOGRID	Neurotransmitter transport|Transport	-	-	-	-	-	-
+111414	5413	-	SEPT5	CDCREL|CDCREL-1|CDCREL1|H5|HCDCREL-1|PNUTL1	9606	Homo sapiens	118	12	0	BIOGRID	Cell cycle|Cell division	-	-	-	-	-	-
+110308	4137	-	MAPT	DDPAC|FTDP-17|MAPTL|MSTD|MTBT1|MTBT2|PPND|PPP1R103|TAU	9606	Homo sapiens	1600	372	9	BIOGRID	N/A	-	-	-	-	-	-
+124180	84660	-	CCDC62	CT109|ERAP75|TSP-NY	9606	Homo sapiens	4	1	0	BIOGRID	N/A	-	-	-	-	-	-
+3196837	104472715	-	SNHG14	115HG|NCRNA00214|UBE3A-AS|UBE3A-AS1	9606	Homo sapiens	1	0	0	BIOGRID	N/A	-	-	-	-	-	-
+118159	27347	-	STK39	DCHT|PASK|SPAK	9606	Homo sapiens	142	39	0	BIOGRID	N/A	-	-	-	-	-	-
+612843	768213	-	MIR671	MIRN671|hsa-mir-671	9606	Homo sapiens	2	0	0	BIOGRID	N/A	-	-	-	-	-	-
+114447	8934	-	RAB29	RAB7L|RAB7L1	9606	Homo sapiens	180	34	0	BIOGRID	Differentiation|Protein transport|Transport	-	-	-	-	-	-
+123056	79993	-	ELOVL7	-	9606	Homo sapiens	26	0	0	BIOGRID	Fatty acid biosynthesis|Fatty acid metabolism|Lipid biosynthesis|Lipid metabolism	-	-	-	-	-	-
+112506	6622	-	SNCA	NACP|PARK1|PARK4|PD1	9606	Homo sapiens	2086	58	8	BIOGRID	N/A	-	-	-	-	-	-
+117491	26020	MSTP087	LRP10	LRP9|MST087	9606	Homo sapiens	181	3	0	BIOGRID	Endocytosis	-	-	-	-	-	-
+112771	6908	RP1-191N21.3	TBP	GTF2D|GTF2D1|HDL4|SCA17|TFIID	9606	Homo sapiens	1022	18	0	BIOGRID	Host-virus interaction|Transcription|Transcription regulation	-	-	-	-	-	-
+126432	135644	DAAP-200B17.3	TRIM40	RNF35	9606	Homo sapiens	108	1	0	BIOGRID	Ubl conjugation pathway	-	-	-	-	-	-
+109368	3123	XXbac-BPG161M6.1	HLA-DRB1	DRB1|DRw10|HLA-DR1B|HLA-DRB|SS1	9606	Homo sapiens	212	7	2	BIOGRID	Adaptive immunity|Immunity	-	-	-	-	-	-
+108810	2534	RP1-66H14.1	FYN	SLK|SYN|p59-FYN	9606	Homo sapiens	691	66	13	BIOGRID	Adaptive immunity|Host-virus interaction|Immunity	-	-	-	-	-	-
+109362	3117	DAQB-109B10.1	HLA-DQA1	CD|CELIAC1|DQ-A1|GSE|HLA-DQA	9606	Homo sapiens	189	1	0	BIOGRID	Adaptive immunity|Immunity	-	-	-	-	-	-
+109367	3122	DASS-397D15.1	HLA-DRA	HLA-DRA1|MLRW	9606	Homo sapiens	285	5	0	BIOGRID	Adaptive immunity|Host-virus interaction|Immunity	-	-	-	-	-	-
+109364	3119	DADB-249P12.2	HLA-DQB1	CELIAC1|HLA-DQB|IDDM1	9606	Homo sapiens	126	5	5	BIOGRID	Adaptive immunity|Immunity	-	-	-	-	-	-
+135855	407006	-	MIR221	MIRN221|miRNA221|mir-221	9606	Homo sapiens	91	0	0	BIOGRID	N/A	-	-	-	-	-	-
+121249	56922	-	MCCC1	MCC-B|MCCA	9606	Homo sapiens	294	9	1	BIOGRID	N/A	-	-	-	-	-	-
+109488	3251	-	HPRT1	HGPRT|HPRT	9606	Homo sapiens	176	12	15	BIOGRID	Purine salvage	-	-	-	-	-	-
+110960	4905	-	NSF	SKD2	9606	Homo sapiens	332	28	3	BIOGRID	Protein transport|Transport	-	-	-	-	-	-
+113174	7326	-	UBE2G1	E217K|UBC7|UBE2G	9606	Homo sapiens	70	9	0	BIOGRID	Ubl conjugation pathway	-	-	-	-	-	-
+114907	9531	-	BAG3	BAG-3|BIS|CAIR-1|MFM6	9606	Homo sapiens	955	38	0	BIOGRID	Apoptosis	-	-	-	-	-	-
+110038	3840	-	KPNA4	IPOA3|QIP1|SRP3	9606	Homo sapiens	341	7	0	BIOGRID	Host-virus interaction|Protein transport|Transport	-	-	-	-	-	-
+138604	442891	-	MIR135B	MIRN135B	9606	Homo sapiens	1	0	0	BIOGRID	N/A	-	-	-	-	-	-
+107286	836	-	CASP3	CPP32|CPP32B|SCA-1	9606	Homo sapiens	239	47	17	BIOGRID	Apoptosis	-	-	-	-	-	-
+113605	7850	-	IL1R2	CD121b|CDw121b|IL-1R-2|IL-1RT-2|IL-1RT2|IL1R2c|IL1RB	9606	Homo sapiens	102	2	0	BIOGRID	N/A	-	-	-	-	-	-
+110381	4217	RP3-325F22.4	MAP3K5	ASK1|MAPKKK5|MEKK5	9606	Homo sapiens	363	16	0	BIOGRID	Apoptosis|Host-virus interaction|Immunity|Innate immunity|Stress response	-	-	-	-	-	-
+118139	27324	-	TOX3	CAGF9|TNRC9	9606	Homo sapiens	37	4	0	BIOGRID	Apoptosis|Transcription|Transcription regulation	-	-	-	-	-	-
+129467	283120	-	H19	ASM|ASM1|BWS|D11S813E|LINC00008|NCRNA00008|PRO2605|WT2	9606	Homo sapiens	27	0	0	BIOGRID	N/A	-	-	-	-	-	-
+113077	7226	-	TRPM2	EREG1|KNP3|LTRPC2|NUDT9H|NUDT9L1|TRPC7	9606	Homo sapiens	17	18	0	BIOGRID	Calcium transport|Ion transport|Sodium transport|Transport	-	-	-	-	-	-
+755922	100124700	-	HOTAIR	HOXAS|HOXC-AS4|HOXC11-AS1|NCRNA00072	9606	Homo sapiens	19	0	0	BIOGRID	N/A	-	-	-	-	-	-
+135793	406944	-	MIR153-1	MIRN153-1	9606	Homo sapiens	0	0	0	BIOGRID	N/A	-	-	-	-	-	-
+117710	26503	-	SLC17A5	AST|ISSD|NSD|SD|SIALIN|SIASD|SLD	9606	Homo sapiens	77	28	0	BIOGRID	Amino-acid transport|Symport|Transport	-	-	-	-	-	-
+113310	7473	-	WNT3	INT4	9606	Homo sapiens	66	0	0	BIOGRID	Wnt signaling pathway	-	-	-	-	-	-
+115123	9779	-	TBC1D5	-	9606	Homo sapiens	164	102	0	BIOGRID	Autophagy|Protein transport|Transport	-	-	-	-	-	-
+114222	8674	RP4-560B9.3	VAMP4	VAMP-4|VAMP24	9606	Homo sapiens	230	14	0	BIOGRID	N/A	-	-	-	-	-	-
+119806	53834	UNQ480/PRO943	FGFRL1	FGFR5|FHFR	9606	Homo sapiens	81	0	0	BIOGRID	N/A	-	-	-	-	-	-
+755954	100126318	-	MIR301B	MIRN301B	9606	Homo sapiens	1	0	0	BIOGRID	N/A	-	-	-	-	-	-
+112493	6609	-	SMPD1	ASM|ASMASE|NPD	9606	Homo sapiens	45	0	8	BIOGRID	Host-virus interaction|Lipid metabolism	-	-	-	-	-	-
+109153	2896	-	GRN	CLN11|GEP|GP88|PCDGF|PEPI|PGRN	9606	Homo sapiens	354	2	0	BIOGRID	N/A	-	-	-	-	-	-
+116446	11315	CTA-215D11.1	PARK7	DJ-1|DJ1|HEL-S-67p	9606	Homo sapiens	498	28	2	BIOGRID	Autophagy|DNA damage|DNA repair|Fertilization|Inflammatory response|Stress response	-	-	-	-	-	-
+109314	3064	-	HTT	HD|IT15	9606	Homo sapiens	609	34	3	BIOGRID	Apoptosis	-	-	-	-	-	-
+119162	50862	-	RNF141	ZFP26|ZNF230	9606	Homo sapiens	15	3	0	BIOGRID	N/A	-	-	-	-	-	-
+135794	406945	-	MIR153-2	MIRN153-2	9606	Homo sapiens	0	0	0	BIOGRID	N/A	-	-	-	-	-	-
+116123	10919	DAAP-66K18.3	EHMT2	BAT8|C6orf30|G9A|GAT8|KMT1C|NG36	9606	Homo sapiens	503	91	0	BIOGRID	N/A	-	-	-	-	-	-
+125536	116843	RP1-55C23.6	SLC18B1	C6orf192|dJ55C23.6	9606	Homo sapiens	39	5	0	BIOGRID	Transport	-	-	-	-	-	-
+114185	8632	hCG_1813078	DNAH17	DNAHL1|DNEL2	9606	Homo sapiens	35	2	0	BIOGRID	N/A	-	-	-	-	-	-
+114838	9448	-	MAP4K4	FLH21957|HEL-S-31|HGK|MEKKK4|NIK	9606	Homo sapiens	331	932	0	BIOGRID	N/A	-	-	-	-	-	-
+108899	2629	-	GBA	GBA1|GCB|GLUC	9606	Homo sapiens	175	26	6	BIOGRID	Cholesterol metabolism|Lipid metabolism|Sphingolipid metabolism|Steroid metabolism|Sterol metabolism	-	-	-	-	-	-
+933793	100128977	-	MAPT-AS1	-	9606	Homo sapiens	0	0	0	BIOGRID	N/A	-	-	-	-	-	-
+129471	283131	-	NEAT1	LINC00084|NCRNA00084|TncRNA|VINC	9606	Homo sapiens	34	0	0	BIOGRID	N/A	-	-	-	-	-	-
+115720	10457	UNQ1725/PRO9925	GPNMB	HGFIN|NMB	9606	Homo sapiens	32	14	0	BIOGRID	N/A	-	-	-	-	-	-
+120651	55384	-	MEG3	FP504|GTL2|LINC00023|NCRNA00023|PRO0518|PRO2160|prebp1	9606	Homo sapiens	8	0	0	BIOGRID	N/A	-	-	-	-	-	-
+114088	8516	-	ITGA8	-	9606	Homo sapiens	99	15	0	BIOGRID	Cell adhesion|Differentiation|Neurogenesis	-	-	-	-	-	-
+117625	26234	-	FBXL5	FBL4|FBL5|FLR1	9606	Homo sapiens	136	89	0	BIOGRID	Ubl conjugation pathway	-	-	-	-	-	-
+112422	6531	-	SLC6A3	DAT|DAT1|PKDYS	9606	Homo sapiens	77	1	145	BIOGRID	Neurotransmitter transport|Symport|Transport	-	-	-	-	-	-
+122077	64127	-	NOD2	ACUG|BLAU|CARD15|CD|CLR16.3|IBD1|NLRC2|NOD2B|PSORAS1	9606	Homo sapiens	174	13	0	BIOGRID	Adaptive immunity|Autophagy|Immunity|Innate immunity	-	-	-	-	-	-
+126903	145282	-	MIPOL1	-	9606	Homo sapiens	129	41	0	BIOGRID	N/A	-	-	-	-	-	-
+116644	22997	UNQ1946	IGSF9B	-	9606	Homo sapiens	9	0	0	BIOGRID	Cell adhesion|Neurogenesis	-	-	-	-	-	-
+122376	65018	-	PINK1	BRPK|PARK6	9606	Homo sapiens	884	8	0	BIOGRID	Autophagy	-	-	-	-	-	-
+108011	1644	-	DDC	AADC	9606	Homo sapiens	9	6	18	BIOGRID	Catecholamine biosynthesis	-	-	-	-	-	-
+117326	25793	LL22NC03-28H9.2	FBXO7	FBX|FBX07|FBX7|PARK15|PKPS	9606	Homo sapiens	814	19	0	BIOGRID	Ubl conjugation pathway	-	-	-	-	-	-
+120938	55833	RP11-176F3.6	UBAP2	UBAP-2	9606	Homo sapiens	220	13	0	BIOGRID	N/A	-	-	-	-	-	-
+535038	652995	-	UCA1	CUDR|LINC00178|NCRNA00178|UCAT1	9606	Homo sapiens	6	1	0	BIOGRID	N/A	-	-	-	-	-	-
+128456	203228	-	C9orf72	ALSFTD|FTDALS	9606	Homo sapiens	1725	3	0	BIOGRID	Autophagy	-	-	-	-	-	-
+112222	6315	-	ATXN8OS	KLHL1AS|NCRNA00003|SCA8	9606	Homo sapiens	0	0	0	BIOGRID	N/A	-	-	-	-	-	-
+127918	165679	-	SPTSSB	ADMP|C3orf57|SSSPTB	9606	Homo sapiens	0	0	0	BIOGRID	Lipid metabolism|Sphingolipid metabolism	-	-	-	-	-	-
+110433	4287	RP11-529H20.5	ATXN3	AT3|ATX3|JOS|MJD|MJD1|SCA3	9606	Homo sapiens	666	51	0	BIOGRID	Transcription|Transcription regulation|Ubl conjugation pathway	-	-	-	-	-	-
+3190553	100996717	-	LOC100996717	-	9606	Homo sapiens	0	0	0	BIOGRID	Notch signaling pathway	-	-	-	-	-	-
+123550	81615	-	TMEM163	DC29|SV31	9606	Homo sapiens	4	3	0	BIOGRID	Transport	-	-	-	-	-	-
+108007	1639	-	DCTN1	DAP-150|DP-150|P135	9606	Homo sapiens	740	217	0	BIOGRID	Cell cycle|Cell division|Mitosis|Transport	-	-	-	-	-	-
+119717	51760	-	SYT17	-	9606	Homo sapiens	76	1	0	BIOGRID	Differentiation	-	-	-	-	-	-
+123314	80816	-	ASXL3	BRPS|KIAA1713	9606	Homo sapiens	180	2	0	BIOGRID	Transcription|Transcription regulation|Ubl conjugation pathway	-	-	-	-	-	-
+125507	116442	RP13-228J13.2	RAB39B	MRX72	9606	Homo sapiens	77	5	0	BIOGRID	Autophagy|Protein transport|Transport	-	-	-	-	-	-
+124893	91942	-	NDUFAF2	B17.2L|MMTN|NDUFA12L|mimitin	9606	Homo sapiens	160	5	0	BIOGRID	Cilium biogenesis/degradation	-	-	-	-	-	-
+107148	683	-	BST1	CD157	9606	Homo sapiens	38	0	10	BIOGRID	N/A	-	-	-	-	-	-
+110825	4750	-	NEK1	NY-REN-55|SRPS2|SRPS2A|SRTD6	9606	Homo sapiens	228	53	1	BIOGRID	Cell cycle|Cell division|Cilium biogenesis/degradation|Mitosis	-	-	-	-	-	-
+129025	254251	-	LCORL	MLR1	9606	Homo sapiens	27	7	0	BIOGRID	Transcription|Transcription regulation	-	-	-	-	-	-
+122309	64805	-	P2RY12	ADPG-R|BDPLT8|HORK3|P2T(AC)|P2Y(12)R|P2Y(AC)|P2Y(ADP)|P2Y(cyc)|P2Y12|SP1999	9606	Homo sapiens	153	0	23	BIOGRID	Blood coagulation|Hemostasis	-	-	-	-	-	-
+111101	5066	-	PAM	PAL|PHM	9606	Homo sapiens	134	472	9	BIOGRID	Lipid metabolism	-	-	-	-	-	-
+111105	5071	KB-152G3.1	PARK2	AR-JP|LPRS2|PDJ|PRKN	9606	Homo sapiens	5965	50	1	BIOGRID	Autophagy|Transcription|Transcription regulation|Ubl conjugation pathway	-	-	-	-	-	-
+113180	7332	-	UBE2L3	E2-F1|L-UBC|UBCH7|UbcM4	9606	Homo sapiens	715	65	0	BIOGRID	Transcription|Transcription regulation|Ubl conjugation pathway	-	-	-	-	-	-
+116646	22999	RP5-1046G13.1	RIMS1	CORD7|RAB3IP2|RIM|RIM1	9606	Homo sapiens	39	16	0	BIOGRID	Differentiation|Exocytosis|Neurotransmitter transport|Sensory transduction|Transport|Vision	-	-	-	-	-	-
+108084	1740	-	DLG2	PPP1R58|PSD-93|PSD93|chapsyn-110	9606	Homo sapiens	69	150	0	BIOGRID	N/A	-	-	-	-	-	-
+114493	9026	-	HIP1R	HIP12|HIP3|ILWEQ	9606	Homo sapiens	263	32	0	BIOGRID	Endocytosis	-	-	-	-	-	-
+108853	2580	-	GAK	DNAJ26|DNAJC26	9606	Homo sapiens	272	194	22	BIOGRID	Cell cycle	-	-	-	-	-	-
+109912	3707	-	ITPKB	IP3-3KB|IP3K|IP3K-B|IP3KB|PIG37	9606	Homo sapiens	31	2	0	BIOGRID	N/A	-	-	-	-	-	-
+108854	2581	-	GALC	-	9606	Homo sapiens	75	0	0	BIOGRID	Lipid degradation|Lipid metabolism|Sphingolipid metabolism	-	-	-	-	-	-
+120186	54832	-	VPS13C	-	9606	Homo sapiens	193	237	0	BIOGRID	Lipid transport|Transport	-	-	-	-	-	-
+109991	3790	-	KCNS3	KV9.3	9606	Homo sapiens	118	0	0	BIOGRID	Ion transport|Potassium transport|Transport	-	-	-	-	-	-
+108506	2212	RP11-5K23.6	FCGR2A	CD32|CD32A|CDw32|FCG2|FCGR2|FCGR2A1|FcGR|IGFR2	9606	Homo sapiens	87	1	40	BIOGRID	Immunity	-	-	-	-	-	-
+135810	406961	-	MIR185	MIRN185|miR-185	9606	Homo sapiens	0	0	0	BIOGRID	N/A	-	-	-	-	-	-
+110034	3836	-	KPNA1	IPOA5|NPI-1|RCH2|SRP1	9606	Homo sapiens	563	61	0	BIOGRID	Host-virus interaction|Protein transport|Transport	-	-	-	-	-	-
+106845	348	-	APOE	AD2|APO-E|LDLCQ5|LPG	9606	Homo sapiens	221	11	9	BIOGRID	Cholesterol metabolism|Host-virus interaction|Lipid metabolism|Lipid transport|Steroid metabolism|Sterol metabolism|Transport	-	-	-	-	-	-
+120855	55737	TCCCTA00141	VPS35	MEM3|PARK17	9606	Homo sapiens	460	40	0	BIOGRID	Host-virus interaction|Protein transport|Transport	-	-	-	-	-	-
+113165	7317	CTD-2522E6.1	UBA1	A1S9|A1S9T|A1ST|AMCX1|CFAP124|GXP1|POC20|SMAX2|UBA1A|UBE1|UBE1X	9606	Homo sapiens	691	340	9	BIOGRID	Ubl conjugation pathway	-	-	-	-	-	-
+106920	427	HSD33	ASAH1	AC|ACDase|ASAH|PHP|PHP32|SMAPME	9606	Homo sapiens	124	18	0	BIOGRID	Lipid metabolism|Sphingolipid metabolism	-	-	-	-	-	-
+116177	10981	-	RAB32	-	9606	Homo sapiens	103	7	0	BIOGRID	N/A	-	-	-	-	-	-
+116973	23400	RP1-37C10.4	ATP13A2	CLN12|HSA9947|KRPPD|PARK9	9606	Homo sapiens	143	157	0	BIOGRID	Transport	-	-	-	-	-	-
+119546	51447	TCCCIA00113	IP6K2	IHPK2|PIUS	9606	Homo sapiens	29	71	0	BIOGRID	Lipid metabolism|Phospholipid metabolism	-	-	-	-	-	-

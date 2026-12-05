@@ -1,0 +1,149 @@
+gene,entrez_id,biogrid_interaction_count,category
+PSAP,5660,154,Lipid metabolism|Sphingolipid metabolism
+CHRNB1,1140,49,Ion transport|Transport
+PIK3CA,5290,312,Angiogenesis|Lipid metabolism|Phagocytosis
+RPS6KL1,83694,54,
+PLA2G6,8398,35,Chemotaxis|Lipid metabolism|Phospholipid metabolism
+UBTF,7343,363,Transcription|Transcription regulation
+GBF1,8729,584,Host-virus interaction|Protein transport|Transport
+MEX3C,51320,117,Ubl conjugation pathway
+FBRSL1,57666,91,
+SETD1A,9739,354,DNA damage|Transcription|Transcription regulation
+SYNJ1,8867,112,Endocytosis|Lipid metabolism
+CTSB,1508,325,
+CTSD,1509,206,
+GPR37,2861,132,
+KCNIP3,30818,56,Apoptosis|Ion transport|Potassium transport|Transcription|Transcription regulation|Transport
+CAB39L,81617,47,
+ATXN2,6311,453,
+RIT2,6014,28,
+SYT11,23208,51,
+LRRK2,120892,724,Autophagy|Differentiation
+SH3GL2,6456,147,Endocytosis
+TMEM175,84286,12,Hydrogen ion transport|Ion transport|Potassium transport|Transport
+SLC2A13,114134,30,Transport
+DYRK1A,1859,1595,Host-virus interaction|Transcription|Transcription regulation
+DNM1L,10059,457,Biological rhythms|Endocytosis|Necrosis
+POLG,5428,148,DNA replication
+STX1B,112755,59,Neurotransmitter transport|Transport
+BIN3,55909,66,Cell cycle|Cell division|Septation
+CAMK2D,817,307,
+SIPA1L2,57568,182,
+RBMS3,27303,62,
+CLCN3,1182,117,Antiport|Ion transport|Transport
+NUCKS1,64710,258,DNA damage|DNA repair
+BRIP1,83990,257,DNA damage|DNA repair
+SCARB2,950,235,Host-virus interaction
+GCH1,2643,92,Tetrahydrobiopterin biosynthesis
+MAPK14,1432,692,Apoptosis|Stress response|Transcription|Transcription regulation
+DNAJC6,9829,82,
+GPR65,8477,2,Apoptosis
+MBNL2,10150,47,Mrna processing|Mrna splicing
+INPP5F,22876,67,
+CRLS1,54675,9,Lipid biosynthesis|Lipid metabolism|Phospholipid biosynthesis|Phospholipid metabolism
+C5ORF24,134553,67,
+HLA-DRB5,3127,51,Adaptive immunity|Immunity
+SNCAIP,9627,91,
+SPPL2B,56928,347,
+SV2C,22987,44,Neurotransmitter transport|Transport
+SEPTIN5,5413,118,Cell cycle|Cell division
+MAPT,4137,1600,
+CCDC62,84660,4,
+SNHG14,104472715,1,
+STK39,27347,142,
+MIR671,768213,2,
+RAB29,8934,180,Differentiation|Protein transport|Transport
+ELOVL7,79993,26,Fatty acid biosynthesis|Fatty acid metabolism|Lipid biosynthesis|Lipid metabolism
+SNCA,6622,2086,
+LRP10,26020,181,Endocytosis
+TBP,6908,1022,Host-virus interaction|Transcription|Transcription regulation
+TRIM40,135644,108,Ubl conjugation pathway
+HLA-DRB1,3123,212,Adaptive immunity|Immunity
+FYN,2534,691,Adaptive immunity|Host-virus interaction|Immunity
+HLA-DQA1,3117,189,Adaptive immunity|Immunity
+HLA-DRA,3122,285,Adaptive immunity|Host-virus interaction|Immunity
+HLA-DQB1,3119,126,Adaptive immunity|Immunity
+MIR221,407006,91,
+MCCC1,56922,294,
+HPRT1,3251,176,Purine salvage
+NSF,4905,332,Protein transport|Transport
+UBE2G1,7326,70,Ubl conjugation pathway
+BAG3,9531,955,Apoptosis
+KPNA4,3840,341,Host-virus interaction|Protein transport|Transport
+MIR135B,442891,1,
+CASP3,836,239,Apoptosis
+IL1R2,7850,102,
+MAP3K5,4217,363,Apoptosis|Host-virus interaction|Immunity|Innate immunity|Stress response
+TOX3,27324,37,Apoptosis|Transcription|Transcription regulation
+H19,283120,27,
+TRPM2,7226,17,Calcium transport|Ion transport|Sodium transport|Transport
+HOTAIR,100124700,19,
+MIR153-1,406944,0,
+SLC17A5,26503,77,Amino-acid transport|Symport|Transport
+WNT3,7473,66,Wnt signaling pathway
+TBC1D5,9779,164,Autophagy|Protein transport|Transport
+VAMP4,8674,230,
+FGFRL1,53834,81,
+MIR301B,100126318,1,
+SMPD1,6609,45,Host-virus interaction|Lipid metabolism
+GRN,2896,354,
+PARK7,11315,498,Autophagy|DNA damage|DNA repair|Fertilization|Inflammatory response|Stress response
+HTT,3064,609,Apoptosis
+RNF141,50862,15,
+MIR153-2,406945,0,
+EHMT2,10919,503,
+SLC18B1,116843,39,Transport
+DNAH17,8632,35,
+MAP4K4,9448,331,
+GBA,2629,175,Cholesterol metabolism|Lipid metabolism|Sphingolipid metabolism|Steroid metabolism|Sterol metabolism
+MAPT-AS1,100128977,0,
+NEAT1,283131,34,
+GPNMB,10457,32,
+MEG3,55384,8,
+ITGA8,8516,99,Cell adhesion|Differentiation|Neurogenesis
+FBXL5,26234,136,Ubl conjugation pathway
+SLC6A3,6531,77,Neurotransmitter transport|Symport|Transport
+NOD2,64127,174,Adaptive immunity|Autophagy|Immunity|Innate immunity
+MIPOL1,145282,129,
+IGSF9B,22997,9,Cell adhesion|Neurogenesis
+PINK1,65018,884,Autophagy
+DDC,1644,9,Catecholamine biosynthesis
+FBXO7,25793,814,Ubl conjugation pathway
+UBAP2,55833,220,
+UCA1,652995,6,
+C9ORF72,203228,1725,Autophagy
+ATXN8OS,6315,0,
+SPTSSB,165679,0,Lipid metabolism|Sphingolipid metabolism
+ATXN3,4287,666,Transcription|Transcription regulation|Ubl conjugation pathway
+LOC100996717,100996717,0,Notch signaling pathway
+TMEM163,81615,4,Transport
+DCTN1,1639,740,Cell cycle|Cell division|Mitosis|Transport
+SYT17,51760,76,Differentiation
+ASXL3,80816,180,Transcription|Transcription regulation|Ubl conjugation pathway
+RAB39B,116442,77,Autophagy|Protein transport|Transport
+NDUFAF2,91942,160,Cilium biogenesis/degradation
+BST1,683,38,
+NEK1,4750,228,Cell cycle|Cell division|Cilium biogenesis/degradation|Mitosis
+LCORL,254251,27,Transcription|Transcription regulation
+P2RY12,64805,153,Blood coagulation|Hemostasis
+PAM,5066,134,Lipid metabolism
+PRKN,5071,5965,Autophagy|Transcription|Transcription regulation|Ubl conjugation pathway
+UBE2L3,7332,715,Transcription|Transcription regulation|Ubl conjugation pathway
+RIMS1,22999,39,Differentiation|Exocytosis|Neurotransmitter transport|Sensory transduction|Transport|Vision
+DLG2,1740,69,
+HIP1R,9026,263,Endocytosis
+GAK,2580,272,Cell cycle
+ITPKB,3707,31,
+GALC,2581,75,Lipid degradation|Lipid metabolism|Sphingolipid metabolism
+VPS13C,54832,193,Lipid transport|Transport
+KCNS3,3790,118,Ion transport|Potassium transport|Transport
+FCGR2A,2212,87,Immunity
+MIR185,406961,0,
+KPNA1,3836,563,Host-virus interaction|Protein transport|Transport
+APOE,348,221,Cholesterol metabolism|Host-virus interaction|Lipid metabolism|Lipid transport|Steroid metabolism|Sterol metabolism|Transport
+VPS35,55737,460,Host-virus interaction|Protein transport|Transport
+UBA1,7317,691,Ubl conjugation pathway
+ASAH1,427,124,Lipid metabolism|Sphingolipid metabolism
+RAB32,10981,103,
+ATP13A2,23400,143,Transport
+IP6K2,51447,29,Lipid metabolism|Phospholipid metabolism

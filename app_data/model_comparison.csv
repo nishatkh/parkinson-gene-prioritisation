@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,MCC,AUROC,AUPRC
+Degree only,0.478,0.1392,0.4231,0.2095,-0.0652,0.4438,0.1929
+Logistic Regression,0.522,0.1875,0.5769,0.283,0.0652,0.5304,0.2318
+Random Forest,0.7296,0.2927,0.4615,0.3582,0.2059,0.6559,0.3134

@@ -1,0 +1,32 @@
+{
+  "scikit_learn": "1.6.1",
+  "networkx": "3.7",
+  "random_state": 42,
+  "string_cutoff": 400,
+  "biogrid_release": "5.0.263",
+  "string_version": "v12.5",
+  "n_genes_string": 17828,
+  "n_string_edges": 430638,
+  "n_integrated_nodes": 18499,
+  "n_integrated_edges": 448767,
+  "n_project_genes": 148,
+  "n_positives": 132,
+  "n_comparison_genes": 660,
+  "n_candidates": 17696,
+  "test_size": 159,
+  "test_positives": 26,
+  "rf_best_params": {
+    "max_depth": 5,
+    "min_samples_leaf": 5,
+    "n_estimators": 200
+  },
+  "lr_best_params": {
+    "model__C": 0.01
+  },
+  "raw_stats": {
+    "biogrid_rows": 37878,
+    "string_links_raw": 1296490,
+    "string_proteins": 19699,
+    "project_rows": 148
+  }
+}
