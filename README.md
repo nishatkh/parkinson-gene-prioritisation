@@ -39,8 +39,3 @@ requirements.txt, run_app.bat, run_app.sh
 5. **Explainable AI** - global SHAP importance and local SHAP for two genes side by side.
 6. **Research output** - top-N ranked list with gene-level evidence (links to Parkinson's project genes, top SHAP feature) as CSV / PDF, plus a one-gene evidence report as CSV / PDF.
 
-## Important notes
-- **Scores are ranking scores, not probabilities.** The list is for research prioritisation only, never for decisions about patients.
-- **The numbers in `app_data/` come from a fresh deterministic re-run** (genes sorted, tied STRING scores ordered by name), so they can differ slightly from your notebook, whose tie order depended on the computer it ran on. The network sizes, 132 positives and 660 comparison genes match the report. Compare `app_data/model_comparison.csv` with Table 9 before quoting numbers.
-- The models were saved with scikit-learn 1.6.1 (pinned in requirements.txt, same as Kaggle). If you use another version, run `python build_data.py` to regenerate them.
-- No independent validation has been run and unlabelled genes are not confirmed negatives (see the report, Q10-Q11).
